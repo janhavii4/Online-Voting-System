@@ -1,44 +1,34 @@
-🗳️ Online Voting System – Backend
-Group Members:
+# 🗳️ Online Voting System – Backend
 
-Janhavi Bhavsar
+A backend REST API for a digital voting platform built with Node.js, 
+Express.js, and MongoDB. Provides complete CRUD operations for managing 
+voters, candidates, and votes through a clean, modular architecture.
 
-Samiksha Mahajan
+---
 
-🚀 Technologies Used:
+## 👩‍💻 Developed By
+- Janhavi Bhavsar
+- Samiksha Mahajan
 
-Node.js
+---
 
-Express.js
+## 🚀 Tech Stack
 
-MongoDB
+| Technology | Purpose |
+|---|---|
+| Node.js | Runtime Environment |
+| Express.js | Web Framework |
+| MongoDB | Database |
+| Mongoose | ODM (Object Data Modeling) |
+| Postman | API Testing |
 
-Mongoose
+---
 
-REST API Architecture
+## ✅ Features
 
-Postman (API Testing)
-
-✅ Features Implemented:
-
-Complete Voter CRUD Operations
-
-Complete Candidate CRUD Operations
-
-Vote Recording System
-
-MongoDB Database Integration
-
-RESTful API Structure
-
-Modular Folder Structure (Models, Routes, Config)
-
-Backend Testing using Postman
-
-📌 Description:
-
-This project is a Backend-based Online Voting System developed using Node.js and Express.js. The system provides REST APIs to manage voters and candidates through complete CRUD operations (Create, Read, Update, Delete).
-
-MongoDB is used as the database for storing voter, candidate, and vote data. The backend is structured using a modular approach with separate models and routes for better maintainability and scalability.
-
-The application was tested using Postman to ensure proper functionality of all API endpoints.
+- Voter Management – Create, Read, Update, Delete voters
+- Candidate Management – Complete CRUD for candidates
+- Vote Recording – Secure vote submission system
+- RESTful API Architecture – Clean, structured endpoints
+- Modular Codebase – Separate Models, Routes, Config folders
+- Database Integration – MongoDB with Mongoose schemas
